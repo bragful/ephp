@@ -1,5 +1,10 @@
 # ePHP
 
+> [!WARNING]
+> **This project is deprecated and archived.**
+>
+> `ePHP` is no longer maintained. Please migrate to **[PinchPi](https://github.com/altenwald/pinchpi)** ([Hex](https://hex.pm/packages/pinchpi)), a clean-slate **PHP 8** interpreter for Erlang/OTP 28+ and Elixir.
+
 [![Build Status](https://github.com/bragful/ephp/actions/workflows/erlang.yml/badge.svg)](https://github.com/bragful/ephp/actions/workflows/erlang.yml)
 [![Codecov](https://img.shields.io/codecov/c/github/bragful/ephp.svg)](https://codecov.io/gh/bragful/ephp)
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://raw.githubusercontent.com/bragful/ephp/master/LICENSE)
